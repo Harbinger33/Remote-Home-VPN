@@ -1,0 +1,16 @@
+{
+  "tun": {
+    "name": "tun0",
+    "ip": "10.100.0.1",
+    "cidr": 24
+  },
+  "listen": {
+    "bind_ip": "0.0.0.0",
+    "bind_port": 4444
+  },
+  "cert": {
+    "certfile": "server.crt",
+    "keyfile": "server.key"
+  },
+  "vpn_prefix": "10.100.0."
+}

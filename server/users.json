@@ -1,0 +1,7 @@
+{
+  "justin": {
+    "pw": "example hash password",
+    "2fa": true,
+    "totp": "example totp code"
+  }
+}
